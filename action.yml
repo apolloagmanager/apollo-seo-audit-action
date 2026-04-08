@@ -1,0 +1,9 @@
+name: 'apollo-seo-audit-action'
+description: 'Scans HTML for deep SEO insights using Apollo intelligence.'
+inputs:
+  stripe_license_key:
+    description: 'Provide your Apollo PRO Stripe License Key (Buy at: https://buy.stripe.com/14AdR896gdPpcY8ekGgEg03)'
+    required: true
+runs:
+  using: 'node16'
+  main: 'index.js'
